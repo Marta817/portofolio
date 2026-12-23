@@ -1,0 +1,529 @@
+{
+  "profile": {
+    "name": "Marta Safitri",
+    "firstName": "MARTA",
+    "lastName": "SAFITRI",
+    "initials": "MS",
+    "heroPhotoUrl": "/images/marta-cutout.png",
+    "portraitPhotoUrl": "/images/marta-portrait.jpg",
+    "disciplines": [
+      "Software Engineering",
+      "Marketing Communication",
+      "Quality Assurance",
+      "Data Analysis",
+      "Finance & Administration"
+    ],
+    "tagline": "Mahasiswi S1 Software Engineering & Student Staff Admisi dan Pemasaran di Telkom University Purwokerto. Berpengalaman magang Marketing Communication di Rumah BUMN Kutoarjo, membangun sistem informasi bersama mitra industri, dan memimpin organisasi.",
+    "location": "Purwokerto, Indonesia",
+    "email": "martakk668@gmail.com",
+    "phone": "0823-2275-8961",
+    "whatsappNumber": "6282322758961",
+    "whatsappUrl": "https://wa.me/6282322758961?text=Halo%20Marta%2C%20saya%20melihat%20portofolio%20kamu%20dan%20ingin%20terhubung.",
+    "linkedin": "https://www.linkedin.com/in/marta-safitri-6b1889327",
+    "linkedinLabel": "linkedin.com/in/marta-safitri-6b1889327",
+    "github": "https://github.com/Marta817",
+    "githubLabel": "github.com/Marta817",
+    "university": "Telkom University Purwokerto",
+    "program": "S1 Software Engineering",
+    "about": "Mahasiswi aktif Program Studi S1 Software Engineering sekaligus Student Staff Admisi dan Pemasaran (Bendahara Marketing Crew) di Telkom University Purwokerto. Berpengalaman menyusun dokumen SRS/SDD dan pengujian QA website mitra, membangun aplikasi web & mobile bersama dosen dan industri, menjalani magang Marketing Communication di Rumah BUMN Kutoarjo, serta memimpin program kampus berskala regional sebagai ketua pelaksana, bendahara, dan kepala departemen.",
+    "focusList": [
+      {
+        "label": "System Analysis & QA",
+        "detail": "Penyusunan dokumen SRS & SDD, pengujian kualitas (Quality Assurance) website sistem informasi TPST BLE Banyumas, serta kolaborasi pengembangan aplikasi web & mobile."
+      },
+      {
+        "label": "Data, Keuangan & Marketing",
+        "detail": "Pengelolaan rekap kas, RAB, dan LPJ menggunakan Spreadsheet/Excel, komunikasi mitra UMKM, desain konten media sosial, serta manajemen event regional."
+      }
+    ]
+  },
+  "education": [
+    {
+      "id": "edu-telu",
+      "institution": "Telkom University Purwokerto",
+      "degree": "S1 Software Engineering",
+      "period": "2024 – Sekarang",
+      "location": "Purwokerto, Jawa Tengah",
+      "highlights": [
+        "Mengembangkan proyek aplikasi web & mobile bersama dosen dan mitra industri (PT Utama Telekomindo, TPST BLE Banyumas, ASPIKMAS).",
+        "Bertugas sebagai Student Staff Admisi & Pemasaran (Bendahara Marketing Crew) serta aktif di HMSE (Head of Creative Economy), Permikomnas Wilayah VII (PSDM), HIPMI, dan HIMAPUR."
+      ]
+    },
+    {
+      "id": "edu-sman6",
+      "institution": "SMA Negeri 6 Purworejo",
+      "degree": "Jurusan MIPA",
+      "period": "Juli 2021 – Juni 2024",
+      "location": "Purworejo, Jawa Tengah",
+      "highlights": [
+        "Delegasi sekolah pada Forum Pelajar (FORPIS) Kabupaten Purworejo.",
+        "Anggota Inti Paskibra (ajudan upacara) dan Palang Merah Remaja (PMR)."
+      ]
+    }
+  ],
+  "internships": [
+    {
+      "id": "intern-rumah-bumn-kutoarjo",
+      "role": "Marketing Communication Intern",
+      "organization": "Rumah BUMN Kutoarjo",
+      "affiliation": "Danantara Indonesia · Rumah BUMN · Telkom Indonesia",
+      "location": "Kutoarjo, Jawa Tengah",
+      "period": "Juni – September 2026",
+      "responsibilities": [
+        "Mengelola komunikasi dan layanan informasi bagi mitra binaan melalui balasan pesan (chat), termasuk mendukung kelancaran operasional dan koordinasi selama kegiatan pelatihan UMKM.",
+        "Merancang materi visual dan desain grafis untuk unggahan Instagram resmi Rumah BUMN Kutoarjo agar informatif dan konsisten dengan identitas program.",
+        "Memproduksi serta mengedit konten media sosial (foto/video) guna mendukung publikasi kegiatan pelatihan, promosi program, dan engagement mitra binaan."
+      ],
+      "tags": [
+        "Marketing Communication",
+        "Desain Grafis Instagram",
+        "Produksi Foto & Video",
+        "Pendampingan UMKM"
+      ],
+      "certificate": {
+        "title": "Certificate of Internship — Marketing Communication",
+        "issuer": "Rumah BUMN Kutoarjo · Telkom Indonesia",
+        "date": "Juni – September 2026",
+        "signatories": "CEO & CFO Rumah BUMN Jawa Tengah",
+        "imageUrl": "/certificates/cert-internship-rumah-bumn.jpg"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-tera",
+      "code": "01",
+      "title": "Aplikasi Penyewaan Perangkat Telekomunikasi B2B (TERA)",
+      "category": "Mobile App",
+      "partner": "PT Utama Telekomindo",
+      "role": "Mobile App Contributor",
+      "summary": "Aplikasi mobile B2B berbasis Flutter dan Supabase untuk mitra PT Utama Telekomindo guna mendigitalisasi proses penyewaan perangkat telekomunikasi secara menyeluruh.",
+      "highlights": [
+        "Membangun fitur dashboard sewa untuk memantau transaksi dan perangkat aktif mitra B2B.",
+        "Mengembangkan manajemen profil perusahaan dan alur notifikasi status penyewaan.",
+        "Merancang modul pusat bantuan untuk mempercepat dukungan operasional mitra."
+      ],
+      "tags": ["Flutter", "Supabase", "Mobile B2B", "Dashboard Sewa"]
+    },
+    {
+      "id": "proj-radio-monitoring",
+      "code": "02",
+      "title": "Website Manajemen Penyewaan & Monitoring Perangkat Radio",
+      "category": "Web Application",
+      "partner": "PT Utama Telekomindo",
+      "role": "Web System Contributor",
+      "summary": "Sistem web terintegrasi hasil kolaborasi dengan PT Utama Telekomindo untuk pemantauan inventaris radio telekomunikasi, utilisasi armada, pengajuan sewa, dan status kontrak.",
+      "highlights": [
+        "Pemantauan inventaris perangkat radio telekomunikasi secara terpusat.",
+        "Pelacakan utilisasi armada dan status masa berlaku kontrak sewa.",
+        "Alur pengajuan sewa digital untuk mendukung efisiensi operasional tim."
+      ],
+      "tags": ["Web System", "Inventory", "Fleet Monitoring", "Contract Tracking"]
+    },
+    {
+      "id": "proj-tpst-ble",
+      "code": "03",
+      "title": "Sistem Informasi Pengelolaan Sampah Terintegrasi — TPST BLE",
+      "category": "Web Application",
+      "partner": "TPST BLE Banyumas",
+      "role": "System Analyst (SRS/SDD) & Quality Assurance",
+      "summary": "Website sistem informasi pengelolaan sampah yang menggantikan pencatatan manual dengan rekapitulasi rentang waktu fleksibel hingga periode tahunan serta ekspor laporan PDF dan Excel.",
+      "highlights": [
+        "Menyusun dokumen kebutuhan dan perancangan sistem (SRS & SDD) agar alur digitalisasi selaras dengan operasional TPST BLE Banyumas.",
+        "Melakukan pengujian kualitas (Quality Assurance) terhadap seluruh alur dan fitur website sebelum digunakan mitra.",
+        "Memverifikasi akurasi fitur rekapitulasi rentang waktu fleksibel (termasuk tahunan) serta ekspor laporan dalam format PDF dan Excel."
+      ],
+      "tags": ["SRS & SDD", "Quality Assurance", "Sistem Informasi", "Export PDF & Excel"]
+    },
+    {
+      "id": "proj-aspikmas",
+      "code": "04",
+      "title": "Website Manajemen Pegawai ASPIKMAS",
+      "category": "Web Application",
+      "partner": "ASPIKMAS (Asosiasi Pengusaha Mikro Banyumas)",
+      "role": "Tim Pengabdian Masyarakat (Kolaborasi Dosen)",
+      "summary": "Sistem informasi berbasis web yang dikembangkan bersama dosen melalui program Pengabdian Masyarakat untuk mendukung pendataan dan manajemen pegawai ASPIKMAS Banyumas.",
+      "highlights": [
+        "Digitalisasi data dan administrasi pegawai untuk pengurus asosiasi UMKM Banyumas.",
+        "Dikembangkan secara kolaboratif bersama dosen Telkom University Purwokerto.",
+        "Antarmuka sederhana agar langsung mudah dioperasikan oleh pengurus."
+      ],
+      "tags": ["Pengabdian Masyarakat", "Web App", "Manajemen Pegawai"]
+    },
+    {
+      "id": "proj-open-po",
+      "code": "05",
+      "title": "Inisiasi Sistem Open Pre-Order (PO) HMSE",
+      "category": "Bisnis & Operasional",
+      "partner": "HMSE Telkom University Purwokerto",
+      "role": "Inisiator & Koordinator Operasional",
+      "summary": "Sistem open pre-order untuk penjualan makanan, korsa program studi, dan PDH HIMA mencakup perencanaan produk, promosi, pencatatan pesanan, hingga distribusi.",
+      "highlights": [
+        "Alur pemesanan dan rekap pembayaran terstruktur untuk berbagai lini produk HIMA.",
+        "Strategi promosi rutin melalui kanal kampus dan event Car Free Day.",
+        "Mendukung keberlanjutan kas dan pendanaan program kerja organisasi."
+      ],
+      "tags": ["Creative Economy", "Open PO", "Marketing", "Order Management"]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "exp-bendahara-mc",
+      "role": "Bendahara Marketing Crew · Student Staff Admisi & Pemasaran",
+      "organization": "Direktorat Pemasaran & Admisi (PADMI) · Telkom University Purwokerto",
+      "location": "Purwokerto",
+      "period": "Okt 2026 – Sekarang",
+      "isActive": true,
+      "featured": true,
+      "category": "Kepemimpinan & Keuangan",
+      "responsibilities": [
+        "Bertugas sebagai Student Staff Admisi dan Pemasaran Telkom University Purwokerto dengan peran Bendahara Marketing Crew.",
+        "Mengelola administrasi keuangan organisasi menggunakan Spreadsheet/Excel, meliputi penyusunan Rencana Anggaran Biaya (RAB), Laporan Pertanggungjawaban (LPJ), serta pengelolaan uang kas.",
+        "Melakukan rekapitulasi data kerja anggota Marketing Crew (jam mulai hingga selesai bertugas) serta mengumpulkan dan memverifikasi kelengkapan dokumen pencairan honor/gaji anggota (KTM, buku rekening, dan tanda tangan)."
+      ]
+    },
+    {
+      "id": "exp-psdm-permikomnas",
+      "role": "Staff PSDM",
+      "organization": "Permikomnas Wilayah VII Jawa Tengah",
+      "location": "Jawa Tengah",
+      "period": "Mei 2026 – Sekarang",
+      "isActive": true,
+      "featured": true,
+      "category": "Kepemimpinan & Keuangan",
+      "responsibilities": [
+        "Menjadi jembatan komunikasi dan kolaborasi strategis antara HIMA informatika/komputer di Permikomnas Wilayah VII dengan BPW Permikomnas Jateng.",
+        "Memfasilitasi dan mengkoordinasikan program kerja kolaborasi seperti seminar, webinar, dan workshop regional.",
+        "Mengelola pencarian pemateri kompeten hingga optimalisasi publikasi media promosi acara.",
+        "Berkoordinasi dengan Departemen Public Relations (PR) dalam menganalisis dan memanfaatkan basis data sponsor potensial lintas daerah."
+      ]
+    },
+    {
+      "id": "exp-head-ekraf",
+      "role": "Head of Creative Economy",
+      "organization": "HMSE Telkom University Purwokerto",
+      "location": "Purwokerto",
+      "period": "Jan 2026 – Sekarang",
+      "isActive": true,
+      "featured": true,
+      "category": "Marketing & Ekraf",
+      "responsibilities": [
+        "Memimpin Departemen Creative Economy dalam pengelolaan produk HIMA (korsa, PDH, dan merchandise).",
+        "Mengelola promosi proyek Departemen Research and Creativity (RAC), termasuk aplikasi dan website, kepada pihak internal maupun eksternal.",
+        "Memperkuat citra dan keberlanjutan finansial organisasi melalui strategi promosi serta pengelolaan produk departemen."
+      ]
+    },
+    {
+      "id": "exp-ketupel-workshop",
+      "role": "Ketua Pelaksana",
+      "organization": "Workshop X Permikomnas Wilayah VII Jateng · HMSE",
+      "location": "Telkom University Purwokerto",
+      "period": "Jul – Sep 2025",
+      "isActive": false,
+      "featured": true,
+      "category": "Kepemimpinan & Keuangan",
+      "certificateId": "cert-permikomnas",
+      "responsibilities": [
+        "Memimpin dan mengkoordinasikan seluruh rangkaian Workshop Software Engineering 2025 bertema “Merintis Bisnis Kreatif di Era Digital” berskala regional Jawa Tengah.",
+        "Bertanggung jawab penuh atas perencanaan konsep, pengorganisasian seluruh divisi panitia, hingga pelaksanaan acara lintas perguruan tinggi."
+      ]
+    },
+    {
+      "id": "exp-bendahara-roadshow",
+      "role": "Bendahara II",
+      "organization": "RoadShow Purworejo · HIMAPUR",
+      "location": "Purworejo",
+      "period": "Nov 2025 – Sekarang",
+      "isActive": true,
+      "featured": false,
+      "category": "Kepemimpinan & Keuangan",
+      "responsibilities": [
+        "Bertanggung jawab penuh atas pengelolaan keuangan operasional kegiatan RoadShow Purworejo.",
+        "Mengelola pembayaran stand expo, konsumsi panitia, serta perlengkapan logistik.",
+        "Melakukan pencatatan keuangan dan menyusun LPJ Keuangan serta LPJ Kegiatan secara akurat."
+      ]
+    },
+    {
+      "id": "exp-staff-roadshow-mc",
+      "role": "Staff Roadshow, Expo, & Visit",
+      "organization": "Marketing Crew (PADMI Telkom University)",
+      "location": "Purwokerto",
+      "period": "Nov 2025 – Okt 2026",
+      "isActive": false,
+      "featured": false,
+      "category": "Marketing & Ekraf",
+      "responsibilities": [
+        "Berperan sebagai staf promosi dalam kegiatan roadshow, expo, dan visit ke SMA/SMK/MA.",
+        "Melakukan promosi kampus secara langsung kepada calon mahasiswa melalui presentasi dan interaksi lapangan di bawah Direktorat Pemasaran dan Admisi (PADMI)."
+      ]
+    },
+    {
+      "id": "exp-bendahara-marketday",
+      "role": "Bendahara",
+      "organization": "Market Day (Semester Ganjil) · HIPMI",
+      "location": "Telkom University Purwokerto",
+      "period": "Okt – Des 2025",
+      "isActive": false,
+      "featured": false,
+      "category": "Kepemimpinan & Keuangan",
+      "responsibilities": [
+        "Mengelola dan mencatat arus keuangan kegiatan Market Day semester ganjil secara sistematis dan transparan.",
+        "Menyusun Laporan Pertanggungjawaban Keuangan serta Laporan Pertanggungjawaban Kegiatan secara akurat."
+      ]
+    },
+    {
+      "id": "exp-koor-malam-puncak",
+      "role": "Koordinator Konsumsi",
+      "organization": "Malam Puncak · HMSE",
+      "location": "Telkom University Purwokerto",
+      "period": "Agu – Des 2025",
+      "isActive": false,
+      "featured": false,
+      "category": "Kepanitiaan & Sosial",
+      "responsibilities": [
+        "Bertanggung jawab atas perencanaan dan distribusi konsumsi untuk seluruh panitia dan peserta.",
+        "Berkoordinasi dengan vendor makanan untuk memastikan ketepatan waktu dan kualitas konsumsi."
+      ]
+    },
+    {
+      "id": "exp-koor-baksos-binangun",
+      "role": "Koordinator Konsumsi",
+      "organization": "Bakti Sosial Desa Binangun · HMSE",
+      "location": "Desa Binangun, Banyumas",
+      "period": "Jun – Okt 2025",
+      "isActive": false,
+      "featured": false,
+      "category": "Kepanitiaan & Sosial",
+      "responsibilities": [
+        "Bertanggung jawab atas distribusi konsumsi panitia dan peserta bakti sosial.",
+        "Memastikan ketersediaan konsumsi sesuai standar kualitas melalui kerja sama vendor makanan."
+      ]
+    },
+    {
+      "id": "exp-selp-5",
+      "role": "Staff Konsumsi",
+      "organization": "LDK Makrab SELP 5.0 · HMSE",
+      "location": "TelU Purwokerto & Villa Harmoni Symphony",
+      "period": "Mei – Sep 2025",
+      "isActive": false,
+      "featured": false,
+      "category": "Kepanitiaan & Sosial",
+      "responsibilities": [
+        "Mengelola perencanaan dan distribusi konsumsi seluruh rangkaian SELP 5.0 (TM, LDK, dan Makrab).",
+        "Berkoordinasi dengan vendor makanan untuk memastikan ketepatan jadwal dan kualitas."
+      ]
+    },
+    {
+      "id": "exp-koor-marketday-mar",
+      "role": "Koordinator Konsumsi",
+      "organization": "Market Day · HIPMI",
+      "location": "Telkom University Purwokerto",
+      "period": "Mar – Mei 2025",
+      "isActive": false,
+      "featured": false,
+      "category": "Kepanitiaan & Sosial",
+      "responsibilities": [
+        "Mengelola perencanaan dan distribusi konsumsi untuk seluruh panitia dan peserta Market Day.",
+        "Berkoordinasi dengan vendor makanan untuk menjaga ketepatan waktu serta kualitas konsumsi."
+      ]
+    },
+    {
+      "id": "exp-sponsor-ramadhan",
+      "role": "Staff Sponsor",
+      "organization": "Festival Ramadhan · BEM",
+      "location": "Aula SMK Telkom Purwokerto",
+      "period": "Feb – Mar 2025",
+      "isActive": false,
+      "featured": false,
+      "category": "Marketing & Ekraf",
+      "responsibilities": [
+        "Mencari dan menghubungi pihak sponsor untuk mendukung pendanaan acara Festival Ramadhan.",
+        "Menjalin komunikasi serta negosiasi dengan UMKM dan brand lokal sebagai mitra acara."
+      ]
+    },
+    {
+      "id": "exp-sosmas-hipmi",
+      "role": "Staff Sosial Masyarakat",
+      "organization": "HIPMI Telkom University Purwokerto",
+      "location": "Purwokerto",
+      "period": "Jan – Des 2025",
+      "isActive": false,
+      "featured": false,
+      "category": "Kepanitiaan & Sosial",
+      "responsibilities": [
+        "Terlibat dalam perencanaan dan pelaksanaan kegiatan sosial, seperti Market Day.",
+        "Membangun kerja sama dengan organisasi eksternal untuk mendukung program sosial."
+      ]
+    },
+    {
+      "id": "exp-staff-ekraf",
+      "role": "Staff EKRAF",
+      "organization": "HMSE Telkom University Purwokerto",
+      "location": "Purwokerto",
+      "period": "Jan 2024 – Des 2025",
+      "isActive": false,
+      "featured": false,
+      "category": "Marketing & Ekraf",
+      "responsibilities": [
+        "Merancang dan menjalankan strategi penjualan produk organisasi (merchandise, makanan, minuman, korsa, PDH HIMA).",
+        "Mengelola sistem open pre-order serta memasarkan produk secara langsung melalui event seperti Car Free Day."
+      ]
+    },
+    {
+      "id": "exp-staff-acara-roadshow",
+      "role": "Staff Acara",
+      "organization": "RoadShow Purworejo · HIMAPUR",
+      "location": "Kabupaten Purworejo",
+      "period": "Nov 2024 – Feb 2025",
+      "isActive": false,
+      "featured": false,
+      "category": "Marketing & Ekraf",
+      "responsibilities": [
+        "Menjadi bagian dari tim promosi Telkom University ke sekolah-sekolah di Kabupaten Purworejo.",
+        "Menyampaikan informasi program studi, kehidupan kampus, dan pengalaman mahasiswa."
+      ]
+    },
+    {
+      "id": "exp-diesnat-se",
+      "role": "Staff Divisi Konsumsi",
+      "organization": "Dies Natalis Software Engineering · HMSE",
+      "location": "Telkom University Purwokerto",
+      "period": "Okt – Des 2024",
+      "isActive": false,
+      "featured": false,
+      "category": "Kepanitiaan & Sosial",
+      "responsibilities": [
+        "Bertanggung jawab atas perencanaan dan distribusi konsumsi dalam 2 rangkaian acara: Seminar Hybrid Nasional dan Malam Puncak.",
+        "Berkoordinasi dengan vendor makanan untuk memastikan ketepatan waktu dan kualitas konsumsi."
+      ]
+    },
+    {
+      "id": "exp-baksos-panti",
+      "role": "Volunteer Divisi Acara",
+      "organization": "Bakti Sosial Panti Asuhan Harapan Mulia · HMSE",
+      "location": "Banyumas",
+      "period": "Okt – Nov 2024",
+      "isActive": false,
+      "featured": false,
+      "category": "Kepanitiaan & Sosial",
+      "responsibilities": [
+        "Berperan sebagai volunteer divisi acara pada kegiatan Bakti Sosial Himpunan Mahasiswa Software Engineering."
+      ]
+    },
+    {
+      "id": "exp-forpis",
+      "role": "Delegasi SMA Negeri 6 Purworejo",
+      "organization": "FORPIS Kabupaten Purworejo",
+      "location": "Kabupaten Purworejo",
+      "period": "Agu 2022 – Sep 2023",
+      "isActive": false,
+      "featured": false,
+      "category": "Kepanitiaan & Sosial",
+      "responsibilities": [
+        "Terpilih sebagai perwakilan pelajar dalam forum diskusi lintas sekolah tingkat kabupaten.",
+        "Berkontribusi aktif dalam pertukaran ide dan solusi terkait isu pelajar se-Kabupaten Purworejo."
+      ]
+    },
+    {
+      "id": "exp-paskibra",
+      "role": "Anggota Inti",
+      "organization": "Paskibra SMA Negeri 6 Purworejo",
+      "location": "Purworejo",
+      "period": "Nov 2022 – Nov 2023",
+      "isActive": false,
+      "featured": false,
+      "category": "Kepanitiaan & Sosial",
+      "responsibilities": [
+        "Mengikuti pelatihan disiplin dan baris-berbaris secara intensif.",
+        "Bertugas sebagai ajudan upacara di sekolah."
+      ]
+    },
+    {
+      "id": "exp-pmr",
+      "role": "Anggota Inti",
+      "organization": "Palang Merah Remaja (PMR) SMA Negeri 6 Purworejo",
+      "location": "Purworejo",
+      "period": "Mei 2022 – Feb 2023",
+      "isActive": false,
+      "featured": false,
+      "category": "Kepanitiaan & Sosial",
+      "responsibilities": [
+        "Aktif dalam pelatihan kepalangmerahan serta kepanitiaan agenda rutin sekolah.",
+        "Membantu membina anggota junior dalam latihan mingguan."
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "id": "cert-internship-bumn",
+      "title": "Certificate of Internship — Marketing Communication",
+      "issuer": "Rumah BUMN Kutoarjo · Danantara · Telkom Indonesia",
+      "date": "Juni – September 2026",
+      "credentialNo": "Rumah BUMN Jawa Tengah",
+      "roleLabel": "Internship",
+      "imageUrl": "/certificates/cert-internship-rumah-bumn.jpg"
+    },
+    {
+      "id": "cert-permikomnas",
+      "title": "Workshop Software Engineering 2025: “Merintis Bisnis Kreatif di Era Digital”",
+      "issuer": "HMSE Telkom University Purwokerto × Permikomnas Wilayah VII",
+      "date": "21 September 2025",
+      "credentialNo": "127/SERTIF-I/K7-PERMIKOMNAS/IX/2025",
+      "roleLabel": "Ketua Pelaksana",
+      "imageUrl": "/certificates/cert-workshop-permikomnas.png"
+    },
+    {
+      "id": "cert-bigdata",
+      "title": "International Guest Lecture 2025: “Big Data Analytics and Applications, Reinforcement Learning, and Motion Analysis”",
+      "issuer": "S1 Sains Data · Telkom University Purwokerto",
+      "date": "24 Juli 2025",
+      "credentialNo": "2598/PS01/SDT-000/VII/2025",
+      "roleLabel": "Participant",
+      "imageUrl": "/certificates/cert-guest-lecture-telu.png",
+      "pdfUrl": "/certificates/cert-guest-lecture-telu.pdf"
+    },
+    {
+      "id": "cert-genah",
+      "title": "Webinar Nasional: “Membuat Website Dalam Hitungan Menit” (3 JP)",
+      "issuer": "Genah Academy Internasional",
+      "date": "04 Agustus 2025",
+      "credentialNo": "012/GAI-W/VIII/2025",
+      "roleLabel": "Peserta",
+      "imageUrl": "/certificates/cert-genah-academy.png",
+      "pdfUrl": "/certificates/cert-genah-academy.pdf"
+    }
+  ],
+  "skills": {
+    "hardSkills": [
+      {
+        "name": "Data & System Analysis (SRS / SDD)",
+        "detail": "Penyusunan dokumen Software Requirements Specification (SRS) & Software Design Document (SDD), analisis kebutuhan sistem, serta pengolahan data operasional dan basis data sponsor."
+      },
+      {
+        "name": "Quality Assurance (QA)",
+        "detail": "Melakukan pengujian fungsionalitas, skenario alur pengguna, dan verifikasi fitur pada website mitra (TPST BLE Banyumas) untuk memastikan sistem berjalan akurat sesuai kebutuhan."
+      },
+      {
+        "name": "Spreadsheet & Microsoft Excel",
+        "detail": "Rekapitulasi kas organisasi, penyusunan Rencana Anggaran Biaya (RAB), Laporan Pertanggungjawaban (LPJ) keuangan, serta pencatatan jam kerja dan honor anggota."
+      }
+    ],
+    "practicalDomains": [
+      "Dokumentasi SRS & SDD",
+      "Website Testing & Quality Assurance",
+      "Google Sheets & Microsoft Excel (RAB, LPJ, Kas)",
+      "Flutter & Supabase (Mobile B2B)",
+      "Sistem Informasi Web & Monitoring",
+      "Marketing Communication & Konten Sosmed",
+      "Desain Grafis & Editing Foto/Video",
+      "Creative Economy, Open PO & Event Management"
+    ],
+    "softSkills": [
+      "Komunikasi interpersonal yang baik dan terbiasa menghadapi mitra eksternal maupun UMKM.",
+      "Manajemen acara dan pengaturan waktu antara perkuliahan, magang, organisasi, dan kepanitiaan.",
+      "Kolaborasi tim dan koordinasi lintas divisi.",
+      "Disiplin dan konsisten menyelesaikan tanggung jawab tepat waktu.",
+      "Inisiatif dan kreatif dalam strategi promosi serta penjualan produk."
+    ]
+  }
+}

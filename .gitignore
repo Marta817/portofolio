@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build output
+dist/
+frontend/dist/
+
+# Environment & local files
+.env
+.env.*
+.vercel
+.DS_Store
+Thumbs.db
+*.log
+
+# Raw source photo & leftover empty folder
+foto marta.jpeg
+backend/
